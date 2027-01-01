@@ -1,3 +1,7 @@
+## Mobile installation update
+
+This ZIP now includes PWA support. Follow `MOBILE-APP-SETUP.md` to deploy the new files and install JDS Keyhold on Android or Windows. Keep your working private `supabase-config.js`; this ZIP intentionally has placeholders.
+
 # JDS Keyhold — deployment and backend setup
 
 ## What is included in this package
